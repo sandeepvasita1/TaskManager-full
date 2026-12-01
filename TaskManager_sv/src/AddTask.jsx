@@ -23,13 +23,54 @@ export default function AddTask() {
     // description:String, 
     // status:String})
   return (
-    <div>
+   
+<div className='min-h-screen bg-gray-100 flex justify-center items-center p-5'>
 
-        <h1>Add Task</h1>
-        <label htmlFor="">Title</label> <input type="text" ref={titleref} />
-        <label htmlFor="">Description</label> <input type="text" ref={descriptionref} />
-        <label htmlFor="">Status</label> <input type="text" ref={statusref} />
-        <button onClick={addTask}>Add Task</button>
+    <div className='bg-white w-full max-w-md p-8 rounded-xl shadow-lg'>
+
+        <h1 className='text-2xl font-bold text-center text-blue-600 mb-6'>
+            Add Task
+        </h1>
+
+        <div className='flex flex-col gap-2 mb-4'>
+            <label className='font-semibold text-gray-700'>Title</label>
+            <input
+                type="text"
+                ref={titleref}
+                placeholder="Enter task title"
+                className='border border-gray-300 rounded-lg px-4 py-2 outline-none focus:ring-2 focus:ring-blue-500'
+            />
+        </div>
+
+        <div className='flex flex-col gap-2 mb-4'>
+            <label className='font-semibold text-gray-700'>Description</label>
+            <input
+                type="text"
+                ref={descriptionref}
+                placeholder="Enter description"
+                className='border border-gray-300 rounded-lg px-4 py-2 outline-none focus:ring-2 focus:ring-blue-500'
+            />
+        </div>
+
+        <div className='flex flex-col gap-2 mb-6'>
+            <label className='font-semibold text-gray-700'>Status</label>
+            <input
+                type="text"
+                ref={statusref}
+                placeholder="Enter status"
+                className='border border-gray-300 rounded-lg px-4 py-2 outline-none focus:ring-2 focus:ring-blue-500'
+            />
+        </div>
+
+        <button
+            onClick={addTask}
+            className='w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition duration-300'
+        >
+            Add Task
+        </button>
+
     </div>
+</div>
+
   )
 }
