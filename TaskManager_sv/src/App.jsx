@@ -5,13 +5,24 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 import AllTask from './AllTask'
 import AddTask from './AddTask'
+import Usertesting from './Usertesting'
+import { Routes, Route } from 'react-router-dom'
+import Verify from './Verify'
+import Reg from './Reg'
 
 function App() {
 
   return (
     <>
-    <AddTask></AddTask>
-    <AllTask></AllTask>
+    <Routes>
+                <Route path="/" element={<Reg />} />
+
+                <Route
+                    path="/verify/:id"
+                    element={<Verify />}
+                />
+            </Routes>
+  
     </>
   )
 }
