@@ -60,7 +60,7 @@ const register = async (req, res) => {
 // Get All Users
 const getAllReg = async (req, res) => {
   try {
-    const data = await Reg.find();
+    const data = await Reg.find("-pass-otp");
     res.json(data);
   } catch (error) {
     res.status(500).json({
